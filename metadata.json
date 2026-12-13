@@ -1,0 +1,6 @@
+{
+  "name": "ATELIER MAISONNE — Luxury Interior Architecture & Design",
+  "description": "Spaces That Feel Like Home. Designed to Feel Like Art. Luxury interior architecture and bespoke residential design studio in Chelsea, London.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

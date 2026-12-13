@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #1c1d1f;
+    color: #f3f3f4;
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #1c1d1f;
+    color: #f3f3f4;
+    overflow-x: hidden;
+  }
+}
+
+/* Subtle mineral plaster and fluted textile surface motifs matching architectural dark canvas */
+.surface-plaster {
+  background-color: #1f2022;
+  background-image:
+    radial-gradient(circle at 22% 18%, rgba(255, 255, 255, 0.03) 0%, transparent 45%),
+    radial-gradient(circle at 78% 72%, rgba(0, 0, 0, 0.25) 0%, transparent 55%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.008) 0px,
+      rgba(255, 255, 255, 0.008) 1px,
+      transparent 1px,
+      transparent 6px
+    );
+}
+
+.surface-drapery {
+  background-color: #202123;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.018) 0px,
+      rgba(255, 255, 255, 0.004) 24px,
+      rgba(0, 0, 0, 0.16) 56px,
+      rgba(255, 255, 255, 0.016) 88px
+    );
+}
+
+.surface-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
